@@ -539,3 +539,42 @@ footer {
   transform: scale(1.05);
   box-shadow: 0 20px 40px rgba(0,0,0,0.15);
 }
+/* Navbar link base */
+.navbar .nav-link {
+  position: relative;
+  font-weight: 500;
+  transition: 0.3s;
+  color: #333;
+}
+
+/* Hover effect */
+.navbar .nav-link:hover {
+  color: #0d6efd;
+}
+
+/* Underline animation */
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(to right, #0d6efd, #00c6ff);
+  transition: 0.4s;
+  border-radius: 5px;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+}
+
+/* ACTIVE page style */
+.navbar .nav-link.active {
+  color: #0d6efd !important;
+  font-weight: 600;
+}
+
+.navbar .nav-link.active::after {
+  width: 100%;
+}
